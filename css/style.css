@@ -1,0 +1,407 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+img{
+    width: 100%;
+}
+body{
+    background-color: rgb(222, 219, 219);
+}
+header{
+    background-color: white;
+}
+
+.float-left{
+    float: left;
+}
+
+.float-right{
+    float: right;
+}
+
+.main-logo{
+    width: 18%;
+}
+
+.hsearch-box{
+    width: 60%;
+}
+
+.main-icons{
+     width: 22%;
+}
+
+
+.main-logo img{
+    padding: 0px 20px;
+    width: 60%;
+}
+
+.hsearch-box{
+    padding: 0px auto;
+}
+
+.clear{
+    clear: both;
+}
+
+.sbox{
+    width: 400px;
+    height: 40px;
+    border: 1px solid black;
+    line-height: 40px;
+    margin: 0px auto;
+    margin-top: 18px;
+    background-color: rgb(201, 190, 190);
+    border-radius: 60px;
+    padding-left:5px;
+}
+
+.hsearch-box input{
+    border: 0px;
+    background-color: transparent;
+    color: black;
+}
+
+.main-icons ul{
+    margin-left: auto;
+
+    width: 300px;
+    height: 80px;
+    line-height: 80px;
+}
+
+.main-icons ul .btn{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: aqua;
+    display: inline-block;
+    list-style: none;
+    line-height: 40px;
+    text-align: center;
+}
+
+.main-icons ul button{
+    border-radius: 10px;
+    width: 100px;
+   display: inline-block;
+    list-style: none;
+    line-height: 40px;
+    text-align: center;
+    background: radial-gradient(circle,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+}
+
+
+
+
+.side-menu{
+    width: 14%;
+    height: 90vh;
+    background-color: white;
+    border-radius: 15px;
+    margin: 10px;
+}
+.id-logo{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: aquamarine;  
+    overflow: hidden;  
+}
+.id-name{
+    padding: 8px;
+}
+.id-switch{
+    padding: 16px;
+}
+.id-switch button{
+    
+    background-color: transparent;
+    border: none;
+}
+.tab-l{
+    list-style: none;
+    padding: 0px;
+}
+.tab-l-1{
+    margin: 8px 18px 0px 18px;
+    padding: 15px 10px;
+    border-radius: 12px;
+}
+li.active{
+    background-color: gray;
+}
+
+.tab-item-img{
+    margin-right: 8px;
+}
+
+.feed-area{
+    width: 60%;
+    height: 600px;
+    padding: 10px;
+}
+.story-heading{
+    margin: 15px;
+    font-size: 25px ;
+    font-weight: 700;
+}
+
+
+.story-area{
+    padding: 20px;
+    width: auto;
+    height: 150px;
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+.story-box{
+    width: 100px;
+    height: auto;
+    padding: 10px;
+    display: inline-block;
+    position: relative;
+    margin-left:16px ;
+}
+.your-story-img{
+    height: 78px;
+    width: 78px;
+    margin-bottom: 8px;
+}
+.story-name{
+    padding-left: 6px;
+}
+.story-add-btn{
+    width: 20px;
+    height: 20px;
+    background-color: rgb(38, 0, 255);
+    text-align: center;
+    line-height: 20px;
+    overflow: hidden;
+    border-radius: 50%;
+    position: absolute;
+    top: 70px;
+    left: 66px;
+}
+.plus{
+    margin: 0px auto;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.border{
+    border: 1px solid black;
+}
+
+.feed-heading{
+    padding: 8px;
+    font-size: 25px ;
+    font-weight: 700;
+}
+.feed-display{
+    width: auto;
+    height: 1000px;
+    background-color: white;
+    border-radius: 25px;
+    padding: 16px;
+}
+.feed-id{
+    width: 40px;
+    height: 40px;
+}
+.feed-id-name{
+    font-size: 13px;
+}
+.reel{
+    width: auto;
+    height: 600px;
+    background-color: black ;
+    border-radius: 25px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+.reel img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.like{
+    padding: 7px 12px;
+    background-color: red;
+    margin-top: 6px;
+    display: inline-block;
+    border-radius: 10px;
+    color: white;
+}
+.comment{
+    margin-left: 8PX;
+    display: inline-block;
+}
+.post-like{
+    width: 100%;
+    margin-top: 9px;
+    position: relative;
+    margin-bottom: 5px;
+}
+.liked-photo .like-img{
+    width: 20px;
+    height: 20px;
+    overflow: hidden;
+    border-radius: 50%;
+    background-color: rgb(255, 47, 47);
+    margin-top: 3px;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+}
+.liked-photo .like-img2{
+    width: 20px;
+    height: 20px;
+    overflow: hidden;
+    border-radius: 50%;
+    background-color: rgb(255, 47, 47);
+    margin-top: 3px;
+    position: absolute;
+    top: 3px;
+    left: 12px;
+}
+.liked-photo .like-img3{
+    width: 20px;
+    height: 20px;
+    overflow: hidden;
+    border-radius: 50%;
+    background-color: rgb(255, 47, 47);
+    margin-top: 3px;
+    position: absolute;
+    top: 3px;
+    left: 20px;
+}
+.post-liked-name p{
+    margin-top: 7px;
+    margin-left: 44px;
+    display: inline-block;
+}
+.comment-section{
+    width: 100%;
+    margin-top: 8px;
+}
+.comment-id{
+    height: 50PX;
+    width: 50px;
+    background-color: antiquewhite;
+    border-radius: 50%;
+    margin: 5px;
+    overflow: hidden;
+    margin-right: 15px;
+}
+.comment-id img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.comment-add-area{
+    width: 70%;
+    height: 40px;
+    background-color: rgb(224, 224, 224);
+    line-height: 24px;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+.comment-written input{
+    border: none;
+    background-color: transparent;
+    width: 700px;
+}
+.comment-emoji i{
+    color: grey;
+    margin: 8px;
+}
+.comment-post{
+    margin: 20px;
+}
+.comment-post button{
+    border: none;
+    background-color: transparent;
+    color: rgb(0, 187, 249);
+}
+
+
+.insight-area{
+    width: 24%;
+    height: 90vh;
+    padding: 18px 36px;
+}
+.insight-heading{
+    font-size: 23px;
+    font-weight: 550;
+}
+.seemore-heading{
+    font-size: 19px;
+    font-weight: 550;
+}
+.views-title-1{
+    margin-top: 8px;
+}
+.views-title{
+    margin-bottom: 8px;
+}
+.time-area{
+    background-color: white;
+    width: auto;
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+.insight-img{
+    background-color: aquamarine;
+    width: 100%;
+    margin-top:8px ;
+    margin-bottom: 12px;
+}
+.insight-img img{
+    width: 100%;
+}
+.sug-heading-1{
+    font-size: 23px;
+    font-weight: 550;
+}
+.suggested{
+    margin-top: 10px;
+}
+.suggested-l{
+    padding: 0px;
+    list-style: none;
+}
+.sugg-id{
+    background-color: antiquewhite;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.sugg-id img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.sugg-name{
+    padding: 10px;
+}
+.sugg-name-2{
+    color: grey;
+    font-size: 13px;
+}
+.sugg-follow{
+    background-color: transparent;
+    border: none;
+    padding: 15px;
+    color: blue;
+}
+.suggested-l-input{
+    margin-top: 8px;
+}
